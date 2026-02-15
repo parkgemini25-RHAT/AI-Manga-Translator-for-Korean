@@ -1,0 +1,5 @@
+{
+  "name": "AI 만화 번역기",
+  "description": "URL을 이용해 만화 페이지를 AI로 번역하고, 플로팅 뷰어로 원본과 번역본을 쉽게 비교할 수 있는 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
